@@ -6,6 +6,8 @@ This is a dynamic web app that allows viral vibes to carry out its business onli
 # Project Feature
 ## Download
 * Course materials
+***
+
   here users are able to
   1. Download course materials
   2. Request for a course material
@@ -18,6 +20,8 @@ This is a dynamic web app that allows viral vibes to carry out its business onli
   5. sort and filter materials from listing page or search result page
   6. rate/like or dislike a material( this will require that they provide an email that ill be verified to minimize spamming)
 * Musics
+***
+
    1. Download music
    2. Request for a song
    3. Report issue with downloading a song
@@ -35,6 +39,8 @@ This is a dynamic web app that allows viral vibes to carry out its business onli
    12. the users will have access to multiple download link to a music
    
 * Videos
+***
+
    1. Download videos
    2. Request for a video
    3. Report issue with downloading a video
@@ -60,7 +66,7 @@ This is a dynamic web app that allows viral vibes to carry out its business onli
       c. bathroom[self/shared]
     5. read house descriptions
     6. house features as tag
-* News status/ update
+* ## News status/ update
    design with UI like FB story/ whats App status
    1. it can be pure text
    2. it can be picture with caption
@@ -71,6 +77,6 @@ This is a dynamic web app that allows viral vibes to carry out its business onli
    7. they can save picture/video or copy text from a status
    8. users can see how many people has viewed a particular status
    9. reply to a status[this will need them to have verification method, by either token sent to phone or mail, once verified, they can enter their phone number or email to respond to a status]
-* advert placement
+* ## advert placement
   this are advert placed all over the website either from admin or from google ads
 
